@@ -20,8 +20,8 @@ nav:
 menu:
   首页: / || fas fa-home
   归档: /archives/ || fas fa-archive
-  分类: /categories/ || fas fa-folder-open
   标签: /tags/ || fas fa-tags
+  分类: /categories/ || fas fa-folder-open
   关于: /about/ || fas fa-heart
 
 # --------------------------------------
@@ -66,7 +66,7 @@ disable_top_img: false
 default_top_img:
 
 # The banner image of index page
-index_img:
+index_img: /images/inder.png
 
 # The banner image of archive page
 archive_img:
@@ -149,7 +149,7 @@ index_top_img_height:
 
 # The subtitle on homepage
 subtitle:
-  enable: false
+  enable: true
   # Typewriter Effect
   effect: true
   # Customize typed.js
@@ -165,6 +165,7 @@ subtitle:
   source: false
   # If you close the typewriter effect, the subtitle will only show the first line of sub
   sub:
+    - 人就活几个瞬间,剩下的都是朝花夕拾
 
 # Article layout on the homepage
 # 1: Cover on the left, info on the right
