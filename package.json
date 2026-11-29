@@ -1,0 +1,45 @@
+{
+  "name": "whalefall-blog",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Whalefall 的安全学习博客，记录 CTF、Pwn 与二进制安全相关内容。使用 Hexo 构建，通过 GitHub Pages 托管。",
+  "scripts": {
+    "build": "hexo generate",
+    "clean": "hexo clean",
+    "server": "hexo server",
+    "deploy": "hexo deploy"
+  },
+  "hexo": {
+    "version": "7.3.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Whalefall-prog/Whalefall-prog.github.io.git"
+  },
+  "keywords": [
+    "hexo",
+    "blog",
+    "ctf",
+    "pwn"
+  ],
+  "author": "Whalefall",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Whalefall-prog/Whalefall-prog.github.io/issues"
+  },
+  "homepage": "https://whalefall-prog.github.io",
+  "dependencies": {
+    "hexo": "^7.3.0",
+    "hexo-cli": "^4.3.2",
+    "hexo-generator-archive": "^2.0.0",
+    "hexo-generator-category": "^2.0.0",
+    "hexo-generator-feed": "^4.0.0",
+    "hexo-generator-index": "^4.0.0",
+    "hexo-generator-tag": "^2.0.0",
+    "hexo-renderer-ejs": "^2.0.0",
+    "hexo-renderer-marked": "^7.0.1",
+    "hexo-renderer-stylus": "^3.0.1",
+    "hexo-server": "^3.0.0",
+    "hexo-theme-landscape": "^1.1.0"
+  }
+}
